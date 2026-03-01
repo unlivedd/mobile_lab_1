@@ -1,0 +1,50 @@
+com.example.weatherapp-jetified-core-viewtree-1.0.0-0 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\00d8fadd1c421ce34c0e8d98cc370871\transformed\jetified-core-viewtree-1.0.0\res
+com.example.weatherapp-jetified-foundation-release-1 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\10671433b39cd016f2dd5cb76f55088f\transformed\jetified-foundation-release\res
+com.example.weatherapp-jetified-graphics-path-1.0.1-2 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\1c001624bde648ec048f32548030c81a\transformed\jetified-graphics-path-1.0.1\res
+com.example.weatherapp-jetified-tracing-1.2.0-3 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\1d1cd3b6043e2d164d73d54e03aaef1f\transformed\jetified-tracing-1.2.0\res
+com.example.weatherapp-jetified-lifecycle-runtime-compose-release-4 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\224fe2bc9ab46f4b7afa9811bb1a07be\transformed\jetified-lifecycle-runtime-compose-release\res
+com.example.weatherapp-jetified-ui-tooling-preview-release-5 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\22b0739c1b74c86bd19b7f0f6562e26d\transformed\jetified-ui-tooling-preview-release\res
+com.example.weatherapp-jetified-ui-tooling-data-release-6 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\2d50e3f599df9cf8bca916fb2c0d7835\transformed\jetified-ui-tooling-data-release\res
+com.example.weatherapp-jetified-activity-compose-1.10.1-7 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\2e8a93326406514dbb71f377b3ebbf02\transformed\jetified-activity-compose-1.10.1\res
+com.example.weatherapp-jetified-runtime-saveable-release-8 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\3493b8afb9b20d6964dddd6c9d281572\transformed\jetified-runtime-saveable-release\res
+com.example.weatherapp-jetified-emoji2-1.3.0-9 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\3c96113c82ac01ab8a909b4e15960bee\transformed\jetified-emoji2-1.3.0\res
+com.example.weatherapp-jetified-lifecycle-runtime-release-10 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\469cd1b58d188fb9854f063aa667c123\transformed\jetified-lifecycle-runtime-release\res
+com.example.weatherapp-jetified-ui-release-11 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\4d558ad8fbfd5c58a6df53b610fdd97f\transformed\jetified-ui-release\res
+com.example.weatherapp-jetified-ui-text-release-12 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\523f44de1b16b0ca66c70654842844d8\transformed\jetified-ui-text-release\res
+com.example.weatherapp-jetified-ui-unit-release-13 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\5da3e31305eff7751a486df1a6dd068b\transformed\jetified-ui-unit-release\res
+com.example.weatherapp-jetified-activity-1.10.1-14 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\62bb3f288424ed7001ec593147300c6e\transformed\jetified-activity-1.10.1\res
+com.example.weatherapp-jetified-material-icons-core-release-15 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\707b27d8d2f682aa31c13c9569d0a071\transformed\jetified-material-icons-core-release\res
+com.example.weatherapp-jetified-ui-tooling-release-16 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\71fe8a81b56189708bb78fe584a579fc\transformed\jetified-ui-tooling-release\res
+com.example.weatherapp-core-1.15.0-17 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\72552b2a3764fb44185f83b873ab4e6b\transformed\core-1.15.0\res
+com.example.weatherapp-jetified-lifecycle-viewmodel-ktx-2.8.7-18 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\7424f3056053fd0a7e0d99320465beb6\transformed\jetified-lifecycle-viewmodel-ktx-2.8.7\res
+com.example.weatherapp-lifecycle-livedata-core-2.8.7-19 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\77330667aab70a4fad39a613947d7f2e\transformed\lifecycle-livedata-core-2.8.7\res
+com.example.weatherapp-jetified-ui-geometry-release-20 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\839829217b01d4dd5140a7a079590458\transformed\jetified-ui-geometry-release\res
+com.example.weatherapp-jetified-ui-util-release-21 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\9f4b61ca107c52e5721aee690d99e2d8\transformed\jetified-ui-util-release\res
+com.example.weatherapp-jetified-animation-core-release-22 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\a605e70d9d4acf4f494f8a9bced1f45d\transformed\jetified-animation-core-release\res
+com.example.weatherapp-core-runtime-2.2.0-23 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\ae73f307fc1ab15eb2139ec5efb7060f\transformed\core-runtime-2.2.0\res
+com.example.weatherapp-jetified-activity-ktx-1.10.1-24 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\aedc0d270bc1212b350305429c3d8a43\transformed\jetified-activity-ktx-1.10.1\res
+com.example.weatherapp-jetified-profileinstaller-1.4.0-25 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\b090ac6b9fad8ae1deee0f866580f477\transformed\jetified-profileinstaller-1.4.0\res
+com.example.weatherapp-jetified-ui-graphics-release-26 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\b1e760e379fb7f826b58e055e7ad4611\transformed\jetified-ui-graphics-release\res
+com.example.weatherapp-jetified-lifecycle-runtime-ktx-release-27 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\b30f7ab2b93d861aa44d09d9a8994803\transformed\jetified-lifecycle-runtime-ktx-release\res
+com.example.weatherapp-jetified-foundation-layout-release-28 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\b341c8c87e76502458a2f04bd5ef83c7\transformed\jetified-foundation-layout-release\res
+com.example.weatherapp-jetified-material-release-29 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\b4d3f85bcdebc0d2bd1fa7b45c0658b0\transformed\jetified-material-release\res
+com.example.weatherapp-jetified-lifecycle-viewmodel-release-30 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\bcd89bc437116b66dabee77b781a0c07\transformed\jetified-lifecycle-viewmodel-release\res
+com.example.weatherapp-jetified-savedstate-1.2.1-31 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\c2749d26fff469f986fdfa311cd100cc\transformed\jetified-savedstate-1.2.1\res
+com.example.weatherapp-jetified-runtime-release-32 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\cab400575f94f3e1477baf85a569aac4\transformed\jetified-runtime-release\res
+com.example.weatherapp-jetified-customview-poolingcontainer-1.0.0-33 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\d683f10f49fcdda0ae5ef61037fa033a\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.example.weatherapp-jetified-animation-release-34 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\d77713d34cc9f1ced3e79225f1f6b655\transformed\jetified-animation-release\res
+com.example.weatherapp-jetified-material-ripple-release-35 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\e107b1ad1891a9384231206f3e0c5307\transformed\jetified-material-ripple-release\res
+com.example.weatherapp-jetified-lifecycle-viewmodel-savedstate-2.8.7-36 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\e4e54c56d8bfad65e9715fcaafdeb242\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.7\res
+com.example.weatherapp-jetified-material3-release-37 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\e828c7e0374fea40e18078f0d477705e\transformed\jetified-material3-release\res
+com.example.weatherapp-jetified-core-ktx-1.15.0-38 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\e8f3bab24b3577528d0a381512b33f80\transformed\jetified-core-ktx-1.15.0\res
+com.example.weatherapp-jetified-lifecycle-process-2.8.7-39 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\e9c8f6b46a88399e3a88bc2558a87b58\transformed\jetified-lifecycle-process-2.8.7\res
+com.example.weatherapp-jetified-savedstate-ktx-1.2.1-40 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\f3196beca1018caa7961a05628dbc4b7\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.weatherapp-jetified-annotation-experimental-1.4.1-41 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\fe821fac6e04d21828da87b69b7c744a\transformed\jetified-annotation-experimental-1.4.1\res
+com.example.weatherapp-jetified-startup-runtime-1.1.1-42 C:\Users\r1cochet\.gradle\caches\8.11.1\transforms\fe91454ff8b9b74d2c41bedd40e9bc56\transformed\jetified-startup-runtime-1.1.1\res
+com.example.weatherapp-pngs-43 C:\Users\r1cochet\Downloads\WeatherApp (3)\WeatherApp\app\build\generated\res\pngs\debug
+com.example.weatherapp-resValues-44 C:\Users\r1cochet\Downloads\WeatherApp (3)\WeatherApp\app\build\generated\res\resValues\debug
+com.example.weatherapp-packageDebugResources-45 C:\Users\r1cochet\Downloads\WeatherApp (3)\WeatherApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.weatherapp-packageDebugResources-46 C:\Users\r1cochet\Downloads\WeatherApp (3)\WeatherApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.weatherapp-debug-47 C:\Users\r1cochet\Downloads\WeatherApp (3)\WeatherApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.weatherapp-debug-48 C:\Users\r1cochet\Downloads\WeatherApp (3)\WeatherApp\app\src\debug\res
+com.example.weatherapp-main-49 C:\Users\r1cochet\Downloads\WeatherApp (3)\WeatherApp\app\src\main\res
